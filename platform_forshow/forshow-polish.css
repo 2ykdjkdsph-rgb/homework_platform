@@ -1,0 +1,847 @@
+body.show-page {
+  background-attachment: fixed;
+}
+
+body.show-page .hero,
+body.show-page .section,
+body.show-page .panel,
+body.show-page .section-card,
+body.show-page .sidebar-card,
+body.show-page .content-card,
+body.show-page .user-card,
+body.show-page .table-wrap,
+body.show-page .matrix-shell,
+body.show-page .student-card,
+body.show-page .card,
+body.show-page .assignment-card,
+body.show-page .growth-panel {
+  box-shadow: 0 24px 56px rgba(44, 33, 22, 0.12);
+}
+
+body.show-page .hero,
+body.show-page .section,
+body.show-page .panel,
+body.show-page .section-card,
+body.show-page .sidebar-card,
+body.show-page .content-card {
+  backdrop-filter: blur(18px);
+}
+
+body.show-page .eyebrow {
+  margin-bottom: 8px;
+}
+
+body.show-page h1,
+body.show-page h2,
+body.show-page h3 {
+  letter-spacing: -0.02em;
+}
+
+body.show-page .btn {
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+}
+
+body.show-page .btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 20px rgba(44, 33, 22, 0.08);
+}
+
+body.auth-page {
+  display: grid;
+  place-items: center;
+  padding: 22px;
+}
+
+body.auth-page .panel {
+  width: min(684px, 100%);
+  padding: 32px 30px;
+  border-radius: 30px;
+}
+
+body.auth-page h1 {
+  font-size: clamp(30px, 4vw, 58px);
+  line-height: 1.04;
+}
+
+body.auth-page p.desc {
+  margin-top: 14px;
+  max-width: 560px;
+  line-height: 1.75;
+}
+
+body.auth-page .tabs {
+  gap: 12px;
+  margin-top: 24px;
+}
+
+body.auth-page .tab,
+body.auth-page .btn {
+  min-height: 44px;
+}
+
+body.auth-page form {
+  gap: 16px;
+  margin-top: 24px;
+}
+
+body.auth-page .links {
+  margin-top: 18px;
+}
+
+body.student-home .wrap {
+  width: min(1260px, calc(100% - 36px));
+}
+
+body.student-home .topbar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 324px;
+  gap: 20px;
+  align-items: start;
+}
+
+body.student-home .topbar > :first-child {
+  min-width: 0;
+}
+
+body.student-home .user-shell {
+  width: 324px;
+  min-width: 324px;
+  margin-left: auto;
+  align-self: start;
+}
+
+body.student-home .hero {
+  padding: 30px;
+}
+
+body.student-home .hero p {
+  max-width: 860px;
+}
+
+body.student-home .section {
+  padding: 18px 24px 24px;
+}
+
+body.student-home .toolbar {
+  align-items: start;
+  margin-bottom: 10px;
+}
+
+body.student-home .toolbar-left {
+  gap: 2px;
+}
+
+body.student-home .toolbar-left .muted {
+  line-height: 1.65;
+}
+
+body.student-home .assignment-grid {
+  gap: 18px;
+}
+
+body.student-home .assignment-card {
+  padding: 20px 20px 18px;
+}
+
+body.student-home .assignment-table th,
+body.student-home .assignment-table td {
+  padding: 13px 12px;
+}
+
+body.student-home .growth-grid {
+  grid-template-columns: minmax(0, 1.52fr) minmax(300px, 1fr);
+  gap: 16px;
+}
+
+body.student-home .growth-panel {
+  padding: 18px;
+}
+
+body.student-home .growth-panel-head {
+  margin-bottom: 10px;
+}
+
+body.student-home .growth-panel-head p {
+  line-height: 1.65;
+}
+
+body.student-home .growth-panel-head > .growth-note,
+body.student-home .growth-signals > .growth-note {
+  display: none;
+}
+
+body.student-home .growth-panel:first-child .viz-card-inner {
+  min-height: 628px;
+}
+
+body.student-home .growth-panel:first-child .viz-face.front .chart-frame {
+  min-height: 548px;
+}
+
+body.student-home .growth-panel:first-child .viz-face.back .chart-frame {
+  min-height: 360px;
+}
+
+body.student-home .growth-track {
+  gap: 10px;
+}
+
+body.teacher-home .section-card {
+  padding: 18px 24px 24px;
+}
+
+body.teacher-home .section-head {
+  margin-bottom: 14px;
+}
+
+body.teacher-home .section-desc {
+  margin-top: 6px;
+  max-width: 760px;
+  line-height: 1.65;
+}
+
+body.teacher-home .page-layout {
+  margin-top: 24px;
+}
+
+body.teacher-home #levelNavMount {
+  top: 18px;
+  margin-left: -132px;
+}
+
+body.teacher-home .level-layout {
+  grid-template-columns: 260px minmax(0, 1fr);
+  gap: 20px;
+}
+
+body.teacher-home .sidebar-card,
+body.teacher-home .content-card {
+  padding: 24px;
+}
+
+body.teacher-home .content-card {
+  overflow: visible;
+}
+
+body.teacher-home .workspace-header {
+  gap: 10px;
+  margin-bottom: 8px;
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+body.teacher-home .workspace-heading {
+  gap: 12px;
+}
+
+body.teacher-home .workspace-heading h3 {
+  line-height: 1.12;
+}
+
+body.teacher-home .toolbar,
+body.teacher-home .sub-toolbar {
+  align-items: start;
+}
+
+body.teacher-home .toolbar {
+  margin-bottom: 10px;
+}
+
+body.teacher-home .sub-toolbar {
+  margin-top: -56px;
+  margin-bottom: 14px;
+  gap: 12px;
+  justify-content: flex-end;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  min-height: 0;
+}
+
+body.teacher-home .sub-toolbar-title {
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  margin-right: 4px;
+}
+
+body.teacher-home .toolbar-block {
+  margin-left: auto;
+}
+
+body.teacher-home .student-card {
+  border-radius: 24px;
+  padding: 20px 18px;
+  min-height: 252px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+body.teacher-home .students-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  align-items: stretch;
+  overflow: visible;
+}
+
+body.teacher-home .student-config-host {
+  position: relative;
+  min-height: 100%;
+  overflow: visible;
+}
+
+body.teacher-home .student-config-card {
+  min-height: 252px;
+  height: 100%;
+  border-radius: 22px;
+  border: 1px dashed rgba(12, 104, 118, 0.28);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.82), rgba(248, 243, 236, 0.9));
+  padding: 20px 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 10px;
+  overflow: hidden;
+}
+
+body.teacher-home .plus-orb {
+  width: 56px;
+  height: 56px;
+  display: inline-grid;
+  place-items: center;
+  border-radius: 999px;
+  border: 1px dashed rgba(12, 104, 118, 0.34);
+  background: rgba(255, 255, 255, 0.86);
+  color: var(--accent);
+  font-size: 34px;
+  line-height: 1;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.88);
+}
+
+body.teacher-home .student-config-label {
+  font-size: 18px;
+  font-weight: 800;
+  transition: transform 0.18s ease;
+}
+
+body.teacher-home .student-config-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+
+body.teacher-home .student-config-card:hover .student-config-label,
+body.teacher-home .student-config-card:focus-within .student-config-label {
+  transform: translateY(-4px);
+}
+
+body.teacher-home .student-config-card:hover .student-config-actions,
+body.teacher-home .student-config-card:focus-within .student-config-actions {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+body.teacher-home .student-config-actions .btn.small {
+  min-width: 92px;
+}
+
+body.teacher-home .config-popover-anchor {
+  display: none !important;
+}
+
+body.teacher-home .config-floating-card {
+  padding: 18px;
+  box-shadow: 0 26px 60px rgba(44, 33, 22, 0.16);
+}
+
+body.teacher-home .config-card-inline {
+  left: calc(100% + 16px);
+  top: 50%;
+  transform: translateY(-50%);
+  width: min(380px, calc(100vw - 120px));
+  z-index: 36;
+}
+
+body.teacher-home .config-card-list {
+  left: auto;
+  right: clamp(72px, 10vw, 132px);
+  top: auto;
+  bottom: -132px;
+  transform: none;
+  width: min(420px, calc(100vw - 120px));
+  z-index: 34;
+}
+
+body.teacher-home .floating-close {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 28px;
+  height: 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  padding: 0;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.94);
+  color: var(--text-main, #203037);
+  font-size: 18px;
+  line-height: 1;
+  box-shadow: 0 8px 16px rgba(44, 33, 22, 0.08);
+}
+
+body.teacher-home .config-floating-card form {
+  position: relative;
+}
+
+body.teacher-home .student-list-stage {
+  position: relative;
+}
+
+body.teacher-home .student-table-shell {
+  border-radius: 22px;
+  border: 1px solid rgba(24, 35, 42, 0.1);
+  background: rgba(255, 255, 255, 0.76);
+  overflow: visible;
+}
+
+body.teacher-home .student-list {
+  overflow: visible;
+}
+
+body.teacher-home .student-list tbody tr:not(.list-edit-row) td {
+  height: 60px;
+}
+
+body.teacher-home .list-action-row td {
+  padding: 10px 8px;
+  vertical-align: middle;
+  height: 60px;
+}
+
+body.teacher-home .list-action-row td:first-child {
+  position: relative;
+  overflow: visible;
+  min-width: 88px;
+}
+
+body.teacher-home .list-cell-entry {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 0;
+  height: 38px;
+  width: 56px;
+  margin: 0 auto;
+}
+
+body.teacher-home .list-plus {
+  width: 38px;
+  height: 38px;
+  display: inline-grid;
+  place-items: center;
+  padding: 0;
+  border-radius: 999px;
+  border: 1px dashed rgba(12, 104, 118, 0.34);
+  background: rgba(255, 255, 255, 0.86);
+  color: var(--accent);
+  font-size: 27px;
+  line-height: 1;
+  flex: 0 0 auto;
+}
+
+body.teacher-home .list-add-actions {
+  position: absolute;
+  left: 58px;
+  top: 50%;
+  transform: translate(-12px, -50%);
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+
+body.teacher-home .list-cell-entry:hover .list-add-actions,
+body.teacher-home .list-cell-entry:focus-within .list-add-actions,
+body.teacher-home .list-add-actions.show {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translate(0, -50%);
+}
+
+body.teacher-home .list-batch-anchor {
+  position: relative;
+}
+
+body.teacher-home .list-edit-row td {
+  background: rgba(255, 252, 247, 0.94);
+  padding: 12px 10px;
+}
+
+body.teacher-home .list-edit-row input {
+  width: 100%;
+  min-height: 40px;
+  border-radius: 12px;
+  border: 1px solid rgba(24, 35, 42, 0.12);
+  background: rgba(255, 255, 255, 0.88);
+  padding: 0 12px;
+}
+
+body.teacher-home .list-edit-actions {
+  white-space: nowrap;
+  text-align: left;
+}
+
+body.teacher-home .list-edit-actions .btn + .btn {
+  margin-left: 8px;
+}
+
+body.teacher-home .course-item {
+  padding: 15px 16px;
+}
+
+body.teacher-home .data-table th,
+body.teacher-home .data-table td,
+body.teacher-home .assignment-table th,
+body.teacher-home .assignment-table td {
+  padding-top: 13px;
+  padding-bottom: 13px;
+  vertical-align: middle;
+}
+
+body.teacher-assignment-list .wrap,
+body.teacher-assignment-detail .wrap {
+  width: min(1288px, calc(100% - 36px));
+}
+
+body.teacher-assignment-list .hero,
+body.teacher-assignment-detail .hero {
+  padding: 30px;
+}
+
+body.teacher-assignment-list .section,
+body.teacher-assignment-detail .section,
+body.teacher-growth .section,
+body.student-review .section {
+  padding: 18px 24px 24px;
+}
+
+body.teacher-assignment-list .table-wrap {
+  border-radius: 24px;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+body.teacher-assignment-list .table-wrap::-webkit-scrollbar,
+body.teacher-assignment-detail .matrix-scroll::-webkit-scrollbar {
+  height: 10px;
+}
+
+body.teacher-assignment-list .table-wrap::-webkit-scrollbar-thumb,
+body.teacher-assignment-detail .matrix-scroll::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: rgba(12, 106, 120, 0.28);
+}
+
+body.teacher-assignment-list table {
+  width: max-content;
+  min-width: 1480px;
+  table-layout: fixed;
+}
+
+body.teacher-assignment-list th,
+body.teacher-assignment-list td {
+  padding: 13px 12px;
+  vertical-align: middle;
+}
+
+body.teacher-assignment-list th:nth-child(1),
+body.teacher-assignment-list td:nth-child(1) {
+  width: 280px;
+  min-width: 280px;
+}
+
+body.teacher-assignment-list th:nth-child(2),
+body.teacher-assignment-list td:nth-child(2) {
+  width: 120px;
+  min-width: 120px;
+}
+
+body.teacher-assignment-list th:nth-child(3),
+body.teacher-assignment-list td:nth-child(3) {
+  width: 180px;
+  min-width: 180px;
+}
+
+body.teacher-assignment-list th:nth-child(4),
+body.teacher-assignment-list td:nth-child(4),
+body.teacher-assignment-list th:nth-child(5),
+body.teacher-assignment-list td:nth-child(5),
+body.teacher-assignment-list th:nth-child(6),
+body.teacher-assignment-list td:nth-child(6),
+body.teacher-assignment-list th:nth-child(8),
+body.teacher-assignment-list td:nth-child(8) {
+  width: 110px;
+  min-width: 110px;
+}
+
+body.teacher-assignment-list th:nth-child(7),
+body.teacher-assignment-list td:nth-child(7) {
+  width: 160px;
+  min-width: 160px;
+}
+
+body.teacher-assignment-list th:nth-child(9),
+body.teacher-assignment-list td:nth-child(9) {
+  width: 300px;
+  min-width: 300px;
+}
+
+body.teacher-assignment-list .ops {
+  display: inline-flex;
+  gap: 10px;
+  flex-wrap: nowrap;
+  align-items: center;
+}
+
+body.teacher-assignment-detail .section-head {
+  margin-bottom: 12px;
+}
+
+body.teacher-assignment-detail .toolbar {
+  margin-bottom: 12px;
+}
+
+body.teacher-assignment-detail .stats {
+  gap: 14px;
+}
+
+body.teacher-assignment-detail .stat {
+  min-height: 104px;
+  padding: 16px 18px;
+}
+
+body.teacher-assignment-detail .cards {
+  gap: 14px;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+}
+
+body.teacher-assignment-detail .card {
+  padding: 16px 17px;
+  border-radius: 24px;
+}
+
+body.teacher-assignment-detail .student-top {
+  margin-bottom: 10px;
+}
+
+body.teacher-assignment-detail .matrix-shell {
+  border-radius: 24px;
+}
+
+body.teacher-assignment-detail .matrix td {
+  width: 248px;
+  min-width: 248px;
+}
+
+body.teacher-assignment-detail .student-name {
+  font-size: 22px;
+}
+
+body.teacher-assignment-detail .student-topic {
+  margin-top: 4px;
+  line-height: 1.58;
+}
+
+body.teacher-assignment-detail .score-grid {
+  gap: 8px;
+}
+
+body.teacher-assignment-detail .score-head {
+  font-size: 12px;
+}
+
+body.teacher-assignment-detail .hint {
+  line-height: 1.6;
+}
+
+body.teacher-assignment-detail .matrix th,
+body.teacher-assignment-detail .matrix td {
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+body.teacher-growth .wrap {
+  width: min(1280px, calc(100% - 36px));
+}
+
+body.teacher-growth .hero {
+  padding: 30px;
+}
+
+body.teacher-growth .growth-grid {
+  grid-template-columns: minmax(0, 1.52fr) minmax(300px, 0.76fr);
+  gap: 16px;
+}
+
+body.teacher-growth .panel {
+  padding: 18px;
+}
+
+body.teacher-growth .panel-head {
+  margin-bottom: 12px;
+}
+
+body.teacher-growth .panel-head > .hint-tag {
+  display: none;
+}
+
+body.teacher-growth .viz-layout {
+  grid-template-columns: minmax(0, 1fr) 196px;
+  gap: 14px;
+}
+
+body.teacher-growth .viz-card-inner {
+  min-height: 510px;
+}
+
+body.teacher-growth .viz-face.front .chart-frame {
+  min-height: 474px;
+}
+
+body.teacher-growth .summary-stack {
+  gap: 16px;
+}
+
+body.teacher-growth .timeline {
+  gap: 14px;
+}
+
+body.teacher-publish .wrap,
+body.student-submit .wrap {
+  width: min(980px, calc(100% - 36px));
+}
+
+body.teacher-publish .panel,
+body.student-submit .panel {
+  padding: 30px;
+}
+
+body.teacher-publish form,
+body.student-submit form {
+  gap: 18px;
+}
+
+body.student-review .wrap {
+  width: min(1200px, calc(100% - 36px));
+}
+
+body.student-review .hero {
+  padding: 30px;
+}
+
+body.student-review .hero-top {
+  align-items: start;
+}
+
+body.student-review .query-bar {
+  gap: 10px;
+  margin-top: 18px;
+}
+
+body.student-review .section h2 {
+  margin-bottom: 10px;
+}
+
+body.student-review .panel {
+  padding: 18px;
+}
+
+body.student-review .grid-2 {
+  gap: 16px;
+}
+
+@media (max-width: 1080px) {
+  body.student-home .topbar,
+  body.teacher-growth .growth-grid,
+  body.teacher-growth .viz-layout {
+    grid-template-columns: 1fr;
+  }
+
+  body.student-home .user-shell {
+    width: 100%;
+    min-width: 100%;
+  }
+
+  body.teacher-home .sub-toolbar {
+    margin-top: 0;
+    justify-content: flex-start;
+  }
+
+  body.teacher-home .toolbar-block {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 720px) {
+  body.auth-page .panel,
+  body.student-home .hero,
+  body.student-home .section,
+  body.teacher-home .section-card,
+  body.teacher-home .sidebar-card,
+  body.teacher-home .content-card,
+  body.teacher-assignment-list .hero,
+  body.teacher-assignment-list .section,
+  body.teacher-assignment-detail .hero,
+  body.teacher-assignment-detail .section,
+  body.teacher-growth .hero,
+  body.teacher-growth .section,
+  body.teacher-publish .panel,
+  body.student-submit .panel,
+  body.student-review .hero,
+  body.student-review .section {
+    padding: 18px;
+    border-radius: 22px;
+  }
+
+  body.teacher-home .level-layout,
+  body.student-home .growth-grid,
+  body.student-review .grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  body.teacher-home .students-grid {
+    grid-template-columns: 1fr;
+  }
+
+  body.teacher-home .config-card-inline,
+  body.teacher-home .config-card-list {
+    left: 50%;
+    right: auto;
+    top: calc(100% + 14px);
+    bottom: auto;
+    transform: translateX(-50%);
+    width: min(420px, calc(100vw - 48px));
+  }
+
+  body.student-home .segment {
+    width: 100%;
+  }
+
+  body.student-home .segment button {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+}
